@@ -1,0 +1,9 @@
+SKILLNEXIS WEEK 2 – SUBMISSION GUIDE
+
+1. Python answers: open notebooks/SkillNexis_Week2_Python_Data_Analysis.ipynb in Google Colab.
+2. When prompted, upload data/sales_data.csv.
+3. Run all cells from top to bottom and check the outputs.
+4. SQL answers: open sql/week2_sql_answers.sql in SQLite (or another SQL tool that supports the syntax).
+5. Upload the whole SkillNexis_Week2_Submission folder contents to your GitHub repository.
+
+The source assignment PDFs did not specify a particular CSV or database. The included data is sample data for demonstrating the requested operations. Use a mentor-provided dataset if available.

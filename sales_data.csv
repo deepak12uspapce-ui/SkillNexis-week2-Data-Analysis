@@ -1,0 +1,13 @@
+Order_ID,Customer_Name,Category,Quantity,Unit_Price,Region
+O001,Asha,Electronics,2.0,1200.0,South
+O002,Ravi,Furniture,1.0,2500.0,North
+O003,Meena,Electronics,1.0,800.0,South
+O004,Kiran,Office Supplies,5.0,100.0,West
+O005,Asha,Furniture,2.0,1500.0,South
+O006,Ravi,Electronics,1.0,2000.0,North
+O007,Divya,Office Supplies,3.0,150.0,East
+O008,Meena,Furniture,1.0,1800.0,South
+O009,Arun,Electronics,2.0,,West
+O010,Divya,,4.0,75.0,East
+O011,Kiran,Office Supplies,,120.0,West
+O011,Kiran,Office Supplies,,120.0,West
